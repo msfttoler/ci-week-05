@@ -1,0 +1,15 @@
+name: Verify Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-release:
+    runs-on: ubuntu-latest
+    steps:
+      # Replace this placeholder with your CI check.
+      - name: CI check placeholder
+        run: echo "Release verification is not configured yet."
